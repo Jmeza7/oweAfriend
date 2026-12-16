@@ -1,0 +1,19 @@
+{
+  "name": "@oweafriend/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lógica pura de oweAfriend: repartos, balances y liquidaciones (sin interfaz ni E/S).",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

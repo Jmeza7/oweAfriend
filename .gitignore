@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+
+# Base de datos local de desarrollo
+apps/server/data/
+
+# Configuración local de herramientas
+.claude/

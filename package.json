@@ -1,0 +1,22 @@
+{
+  "name": "oweafriend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gastos compartidos para grupos: quién debe a quién y cómo saldarlo con el menor número de pagos.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w @oweafriend/server\" \"npm run dev -w @oweafriend/web\"",
+    "seed": "npm run seed -w @oweafriend/server",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build -w @oweafriend/web"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
